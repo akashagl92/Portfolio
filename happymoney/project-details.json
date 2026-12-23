@@ -1,23 +1,40 @@
 [
   {
-    "name": "awesome-mcp-servers-1",
-    "fullName": "akashagl92/awesome-mcp-servers-1",
-    "description": "Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock.",
-    "url": "https://github.com/akashagl92/awesome-mcp-servers-1",
-    "homepage": "https://www.tensorblock.co/mcp",
+    "name": "Portfolio",
+    "fullName": "akashagl92/Portfolio",
+    "description": "Build a portfolio using my github repo",
+    "url": "https://github.com/akashagl92/Portfolio",
+    "homepage": null,
     "isPrivate": false,
-    "language": null,
+    "language": "HTML",
     "languages": {
-      "TypeScript": 248487
+      "HTML": 1021690,
+      "TypeScript": 393032,
+      "CSS": 287517,
+      "Shell": 120954,
+      "JavaScript": 94618,
+      "Python": 80321,
+      "Handlebars": 5679,
+      "Vue": 3564
     },
     "stars": 0,
     "forks": 0,
-    "createdAt": "2026-12-21T22:32:57Z",
-    "updatedAt": "2026-12-21T22:32:58Z",
-    "pushedAt": "2026-12-21T22:34:59Z",
+    "createdAt": "2025-12-19T03:23:05Z",
+    "updatedAt": "2026-11-12T16:29:11Z",
+    "pushedAt": "2026-12-22T14:27:26Z",
     "topics": [],
-    "readme": "<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/readme/masthead-dark.svg\">\n  <img src=\"assets/readme/masthead-light.svg\" alt=\"TensorBlock MCP Index\" width=\"850\">\n</picture>\n\n# Awesome MCP Servers ![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)\n\nTensorBlock MCP Index is a community-curated directory of Model Context Protocol (MCP) servers with project profiles, install-config previews, and a public API.\n\n**[Browse MCP servers](https://www.tensorblock.co/mcp)** · **[Add your server](#add-or-improve-an-entry)** · **[API](#hosted-mcp-index-api)** · [Browse by category](#browse-by-category)\n\n[![LagrangeCloud: Run your MCP-powered agent](assets/readme/lagrange.svg)](https://lgr.tensorblock.co/)\n\nBuilt by TensorBlock; runs our review and badge agents. [Try with $5 credit (MCP50)](https://lgr.tensorblock.co/console/?coupon=MCP50) · [Setup guide](https://github.com/TensorBlock/lagrange-plugins)\n\n## MCP Maintainer Quick Start\n\nIf you maintain an MCP server, the index can give your project a public profile, install-config previews, API metadata, and a README badge.\n\n1. Add your server in the best `docs/*.md` category, or use the [Add MCP server issue form](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=add-mcp-server.yml).\n2. Include install, transport, auth, supported clients, docs, license, endpoint, and tool details when you have them.\n3. After merge, the follow-up comment gives you the public profile URL, API profile URL, install-config links, and badge markdown.\n4. For newly accepted GitHub projects, our agent proposes a README badge PR in the project's source repository. You decide whether to merge it. You can also add the badge manually; it links users to your indexed profile. No signup or profile claim is required.\n5. Claim your profile or send metadata fixes through the [claim profile](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=claim-profile.yml) and [metadata improvement](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=improve-metadata.yml) forms. Valid profile claims and structured metadata updates generate draft metadata PRs; once reviewed, merged, and deployed, the public profile shows maintainer claim status plus install, auth, docs, license, tool, and verification metadata when available. Claim status is separate from TensorBlock verification.\n\n**Community:** [Discord](https://discord.gg/yefvtqDd2w) · [X / Twitter](https://twitter.com/tensorblock_aoi) · [Hugging Face](https://huggingface.co/tensorblock) · [Telegram](https://t.me/TensorBlock)\n\n## Coverage\n\nBrowse the [MCP Index](https://www.tensorblock.co/mcp) or explore the full directory in the category files under `docs/*.md`.\n\n## Community Cleanup Queue\n\nWant to contribute without adding a new server? Start with the [MCP Index Community Cleanup Queue](docs/community-cleanup-queue.md). It links to live GitHub issue queues for good first metadata fixes, broken entries, catalog-health reports, new server submissions, client config requests, and profile claims.\n\nCleanup work improves the value of the hosted index: fewer duplicates, fresher source links, better install metadata, clearer categories, and more trustworthy profiles.\n\n## How to Participate\n\nThis repo is a community directory plus a hosted index. Every useful contribution makes the MCP Index easier for people and agents to search, compare, install, and verify.\n\nChoose the path that matches what you want to do.\n\n**If you maintain an MCP server:**\n\n- Share your public MCP profile from [https://www.tensorblock.co/mcp](https://www.tensorblock.co/mcp) so users can inspect metadata, install configs, source links, and badges without reading the raw markdown.\n- Add your server to the best category under [Browse by Category](#browse-by-category), or use the [Add MCP server issue form](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=add-mcp-server.yml).\n- Improve your existing entry with install command, transport, auth requirements, supported clients, docs URL, license, endpoint, and tool details. Use the [metadata issue form](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=improve-metadata.yml) if you do not want to open a PR directly; when the profile id and structured values are clear, automation drafts a metadata sidecar PR for maintainer review.\n- Claim your TensorBlock MCP profile with the [claim profile issue form](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=claim-profile.yml). Claims show community maintainer ownership metadata and do not imply TensorBlock verification.\n- Add the TensorBlock MCP Index badge to your project README so users can jump from your repo to the indexed profile.\n\n**If you build MCP clients, agents, or developer tools:**\n\n- Use the hosted API at [https://mcp-index.tensorblock.co](https://mcp-index.tensorblock.co) to search servers, fetch normalized profiles, list categories, or generate install-config previews.\n- Request another install target with the [client config issue form](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=request-client-config.yml). Include the client name, expected config shape, example config, and official docs. Clear requests generate a draft client-config spec PR so maintainers can review the target before implementation.\n- Help improve the config generator for Claude Desktop, Cursor, Codex, VS Code, and future clients.\n\n**If you want to improve the index itself:**\n\n- Fix duplicate, stale, broken, or poorly categorized entries. Use the [broken entry issue form](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=report-broken-entry.yml) when you want maintainers to triage it. Clear dead-link reports can generate direct cleanup PRs, while duplicate, stale, category, safety, or unclear reports generate draft investigation PRs so cleanup work can be reviewed and tracked.\n- Add missing metadata that makes search and install generation more accurate.\n- Pick a scoped cleanup task from the [community cleanup queue](docs/community-cleanup-queue.md).\n- Propose verification signals, ranking improvements, or better category rules. The catalog health checker also runs on a schedule to flag duplicate primary links, missing GitHub repos, archived repos, and disabled repos as broken-entry reports.\n- Join the [TensorBlock Discord](https://discord.com/invite/Ej5NmeHFf2) to discuss roadmap work before opening a larger PR.\n\nIssue forms are routed automatically. When you submit a server, metadata update, profile claim, client config request, or broken-entry report, the repo adds the right triage labels and posts the next steps so contributors and maintainers can keep the workflow moving. Server submissions with a clear category can generate draft docs PRs, structured metadata updates or profile claims can generate draft metadata PRs, clear client-config requests can generate draft spec PRs, and clear broken-entry reports can generate either direct cleanup PRs or draft investigation PRs depending on the report type.\n\nNew server submissions also get intake status labels so the queue is easier to review at scale:\n\n- `needs-metadata` means required fields, a valid project URL, or category routing still need contributor/maintainer input.\n- `duplicate` means the submitted project URL already appears in the catalog.\n- `ready-for-pr` means automation created or updated a draft docs PR for maintainer review.\n- `automation-blocked` means automation generated a branch but GitHub permissions blocked PR creation.\n\nMaintainers can run **MCP Add Server Intake Refresh** from GitHub Actions to backfill or repair these labels across open server submissions. Run it with `dry_run=true` first to preview changes, then rerun with `dry_run=false` to apply them.\n\nNew server entries can be simple, but high-quality metadata makes the profile much more useful. The best entries answer:\n\n- What can an agent do with this server?\n- How does a user install or connect to it?\n- Does it use `stdio`, `sse`, or `streamable-http`?\n- Does it require an API key, OAuth, bearer token, or no auth?\n- Which MCP clients does it support?\n- Where are the setup docs, source repo, license, and public endpoint?\n\nAfter a PR lands on `main`, the deploy workflow rebuilds the catalog and profiles. The hosted API and public profile pages refresh after the Railway deployment succeeds.\n\nThe scheduled catalog health check uses the generated catalog to open `catalog-health` issues for duplicate links and stale or unreachable GitHub repositories. Those issues feed back into the same broken-entry report workflow, so verified dead links can become direct cleanup PRs and ambiguous cleanup work can become reviewable investigation PRs instead of staying as loose maintainer notes.\n\n## TensorBlock MCP Index\n\nThis repo is both a community directory and an agent-ready index. Humans add MCP servers in markdown category pages; the indexer turns those entries into structured data that agents can search, inspect, and use to draft install configs.\n\n### Hosted MCP Index API\n\nTensorBlock provides the MCP Index API as free community infrastructure. We contribute the compute, hosting, data normalization, and ongoing maintenance needed to make this directory usable by agents and applications without requiring every user to clone the repo or parse markdown.\n\nPublic website:\n\n```text\nhttps://www.tensorblock.co/mcp\n```\n\nBase URL:\n\n```text\nhttps://mcp-index.tensorblock.co\n```\n\nUseful endpoints:\n\nFor programmatic search, profiles and install configs, [create a free Registry API Key](https://www.tensorblock.co/mcp/api-keys) with GitHub sign-in and send `Authorization: Bearer <your-key>`. These data endpoints require a key once mandatory authentication is enabled. Website browsing, badges and GitHub contributions remain public and free. See the [API guide](docs/index-api.md) for examples.\n\n- `GET /` - discover available endpoints and current catalog size.\n- `GET /v1/categories` - list categories with entry counts and source docs.\n- `GET /v1/servers?query=postgres&limit=5` - search servers by name, description, category, or URL.\n- `GET /v1/servers?category=Databases&transport=stdio` - filter by category, transport, auth type, and result limit.\n- `GET /v1/servers/recent?limit=12` - list recently added servers using git-derived catalog timestamps.\n- `GET /v1/servers/updated?limit=12` - list recently updated entries using git-derived catalog timestamps.\n- `GET /v1/servers/{id}` - fetch the normalized profile for one MCP server.\n- `GET /v1/servers/{id}/badge.svg` - render a TensorBlock MCP Index badge for project READMEs.\n- `GET /v1/servers/{id}/install-config?client=claude-desktop` - generate an MCP client config for Claude Desktop, Cursor, Codex, or VS Code.\n- `https://tensorblock.co/mcp/servers/{id}` - share a public website profile for an indexed server.\n\nWhat the API supports today:\n\n- Search MCP servers by keyword.\n- Filter by category, transport, auth type, and result limit.\n- Browse recently added and recently updated servers.\n- Browse all categories with entry counts.\n- Fetch a normalized server profile by stable server id.\n- Generate install-config previews for Claude Desktop, Cursor, Codex, and VS Code.\n\nWe want this registry to support more MCP clients and installation formats over time. If you want another client, package manager, transport, auth flow, or metadata field supported, please open an issue or PR with the expected config shape and examples.\n\nWe plan to keep investing in this hosted registry: improving metadata quality, expanding install-config coverage, adding verification signals, and keeping the service available for the MCP community. Contributors are welcome to help build the registry by adding servers, improving metadata, reporting bad entries, and proposing better search or verification workflows. When changes land on `main`, the deploy workflow rebuilds the catalog and profiles before publishing, so newly merged server entries become searchable after the Railway deployment succeeds.\n\nHow entries become index data:\n\n1. The source of truth is the category markdown under `docs/*.md`.\n2. Optional `data/server-metadata/*.json` sidecars preserve structured install, transport, auth, client, and license metadata without making the markdown entry long.\n3. Each server entry is parsed from a markdown bullet with a link and description.\n4. `npm run catalog:build` merges markdown entries with sidecar metadata and generates `data/catalog.json`.\n5. `npm run profiles:build` generates `data/profiles/*.json` for stable per-server profiles.\n6. The deploy workflow publishes the refreshed catalog to the hosted API after changes land on `main`.\n\nFor local development, run `npm ci` and `npm run catalog:build` before running tests or starting a server. The generated catalog is not committed.\n\n- `npm run registry:mcp` starts a local registry MCP server with `search_servers`, `get_server_profile`, and `get_install_config` tools.\n- `npm run registry:api:dev` starts a local HTTP API for search, category browsing, profiles, and install configs. See [TensorBlock MCP Index API](docs/index-api.md).\n\nContributors still submit normal awesome-list entries, but better metadata makes each entry more useful to agents. See the [MCP Index Metadata Contribution Guide](docs/index-alpha/contribution-guide.md) for examples.\n\n## Add or Improve an Entry\n\nTo add a new MCP server:\n\n1. Pick the best category from [Browse by Category](#browse-by-category).\n2. Open that category page under `docs/`.\n3. Add one markdown bullet using this format:\n   ```\n   - [Server Name](https://github.com/owner/repo): Brief description of what the MCP server lets an agent do. Install: `npx your-package`.\n   ```\n4. Search the repo for your URL or project name to avoid duplicates.\n5. Open a pull request.\n\nIf you are not sure where the server belongs, use the [Add MCP server issue form](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=add-mcp-server.yml) and we can help route it. When the form has enough information, automation can draft a PR with both the markdown entry and a metadata sidecar.\n\nTo improve an existing server, edit the same markdown bullet where the server is listed, or use the [metadata issue form](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=improve-metadata.yml) with the TensorBlock profile id and structured values such as `Install:`, `Transport:`, `Auth:`, `Docs URL:`, `License:`, and `Tools:`. Clear metadata issues can generate a draft sidecar PR automatically.\n\n`data/server-metadata/*.json` files are source metadata used by the indexer. Generated files such as `data/catalog.json` and `data/profiles/*.json` are maintained by the indexer. If you only add a simple server entry, editing the relevant `docs/*.md` category page is enough for the PR.\n\nFor metadata and indexer examples, see the [MCP Index Metadata Contribution Guide](docs/index-alpha/contribution-guide.md).\n\nFor maintainers validating a metadata/indexer change:\n\n```\nnpm run catalog:build\nnpm run profiles:build\nnpm test\nnpm run typecheck\nnpm run build\n```\n\n## Browse by Category\n\nBrowse the full directory in the category pages below, or use the [Registry API](docs/index-api.md) for agent-native search.\n\n| Category | Listed entries | Full list |\n| --- | ---: | --- |\n| AI & LLM Integration | 1,632 | [Browse](docs/ai--llm-integration.md) |\n| Art, Culture & Media | 82 | [Browse](docs/art-culture--media.md) |\n| Browser Automation & Web Scraping | 281 | [Browse](docs/browser-automation--web-scraping.md) |\n| Build & Deployment Tools | 88 | [Browse](docs/build--deployment-tools.md) |\n| Cloud Platforms & Services | 373 | [Browse](docs/cloud-platforms--services.md) |\n| Code Analysis & Quality | 118 | [Browse](docs/code-analysis--quality.md) |\n| Code Execution | 164 | [Browse](docs/code-execution.md) |\n| Communication & Messaging | 334 | [Browse](docs/communication--messaging.md) |\n| Content Management Systems | 60 | [Browse](docs/content-management-systems-cms.md) |\n| Data Analysis & Business Intelligence | 244 | [Browse](docs/data-analysis--business-intelligence.md) |\n| Databases | 299 | [Browse](docs/databases.md) |\n| Developer Productivity & Utilities | 414 | [Browse](docs/developer-productivity--utilities.md) |\n| Filesystems | 56 | [Browse](docs/filesystems.md) |\n| Finance & Crypto | 445 | [Browse](docs/finance--crypto.md) |\n| Frameworks | 245 | [Browse](docs/frameworks.md) |\n| Gaming | 108 | [Browse](docs/gaming.md) |\n| Hardware & IoT | 67 | [Browse](docs/hardware--iot.md) |\n| Healthcare & Life Sciences | 59 | [Browse](docs/healthcare--life-sciences.md) |\n| Infrastructure | 162 | [Browse](docs/infrastructure.md) |\n| Knowledge Management & Memory | 572 | [Browse](docs/knowledge-management--memory.md) |\n| Location & Maps | 92 | [Browse](docs/location--maps.md) |\n| Marketing, Sales & CRM | 189 | [Browse](docs/marketing-sales--crm.md) |\n| Monitoring & Observability | 88 | [Browse](docs/monitoring--observability.md) |\n| Multimedia Processing | 212 | [Browse](docs/multimedia-processing.md) |\n| Operating System & Command Line | 107 | [Browse](docs/operating-system--command-line.md) |\n| Project & Task Management | 222 | [Browse](docs/project--task-management.md) |\n| Real Estate & Home Services | 3 | [Browse](docs/real-estate--home-services.md) |\n| Science & Research | 118 | [Browse](docs/science--research.md) |\n| Search | 172 | [Browse](docs/search.md) |\n| Security | 140 | [Browse](docs/security.md) |\n| Social Media & Content Platforms | 112 | [Browse](docs/social-media--content-platforms.md) |\n| Sports | 3 | [Browse](docs/sport.md) |\n| Travel & Transportation | 51 | [Browse](docs/travel--transportation.md) |\n| Utilities & Helpers | 357 | [Browse](docs/utilities--helpers.md) |\n| Version Control | 78 | [Browse](docs/version-control.md) |\n\n## Star History\n\n<a href=\"https://www.star-history.com/?repos=tensorblock%2Fawesome-mcp-servers&amp;type=date&amp;legend=bottom-right\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/chart?repos=tensorblock/awesome-mcp-servers&amp;type=date&amp;theme=dark&amp;legend=bottom-right\" />\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/chart?repos=tensorblock/awesome-mcp-servers&amp;type=date&amp;legend=bottom-right\" />\n    <img alt=\"TensorBlock Awesome MCP Servers star history\" src=\"https://api.star-history.com/chart?repos=tensorblock/awesome-mcp-servers&amp;type=date&amp;legend=bottom-right\" />\n  </picture>\n</a>\n",
+    "readme": "# Akash Agrawal - 2026 Engineering Portfolio\n\n## Executive Summary\n\nThis portfolio represents a **Data & AI Product Leader** who combines strategic product thinking with deep technical execution. With **930 commits across 14 repositories** in 2025-2026, the work demonstrates a unique ability to architect and build production-grade systems that bridge **data science research**, **marketing technology**, and **agentic AI**—all while maintaining rigorous engineering practices.\n\n## 🌐 Live Sites\n\n- **General**: [Live Site](https://akashagl92.github.io/Portfolio/)\n- **Abnormal-tailored**: [Explore](https://akashagl92.github.io/Portfolio/abnormal/)\n- **Aifoundry-tailored**: [Explore](https://akashagl92.github.io/Portfolio/aifoundry/)\n- **Airbnb-tailored**: [Explore](https://akashagl92.github.io/Portfolio/airbnb/)\n- **Alivo-tailored**: [Explore](https://akashagl92.github.io/Portfolio/alivo/)\n- **Ambience-tailored**: [Explore](https://akashagl92.github.io/Portfolio/ambience/)\n- **Circle-tailored**: [Explore](https://akashagl92.github.io/Portfolio/circle/)\n- **Consensys-tailored**: [Explore](https://akashagl92.github.io/Portfolio/consensys/)\n- **Cresta-tailored**: [Explore](https://akashagl92.github.io/Portfolio/cresta/)\n- **Crunchyroll-tailored**: [Explore](https://akashagl92.github.io/Portfolio/crunchyroll/)\n- **Ey-tailored**: [Explore](https://akashagl92.github.io/Portfolio/ey/)\n- **Fedex-tailored**: [Explore](https://akashagl92.github.io/Portfolio/fedex/)\n- **Happymoney-tailored**: [Explore](https://akashagl92.github.io/Portfolio/happymoney/)\n- **Hershey-tailored**: [Explore](https://akashagl92.github.io/Portfolio/hershey/)\n- **Kraken-tailored**: [Explore](https://akashagl92.github.io/Portfolio/kraken/)\n- **Motive-tailored**: [Explore](https://akashagl92.github.io/Portfolio/motive/)\n- **Quince-tailored**: [Explore](https://akashagl92.github.io/Portfolio/quince/)\n- **Reku-tailored**: [Explore](https://akashagl92.github.io/Portfolio/reku/)\n- **Root-tailored**: [Explore](https://akashagl92.github.io/Portfolio/root/)\n- **Scopely-tailored**: [Explore](https://akashagl92.github.io/Portfolio/scopely/)\n- **Sprinklr-tailored**: [Explore](https://akashagl92.github.io/Portfolio/sprinklr/)\n- **Stellantis-tailored**: [Explore](https://akashagl92.github.io/Portfolio/stellantis/)\n- **Texasinstruments-tailored**: [Explore](https://akashagl92.github.io/Portfolio/texasinstruments/)\n- **Torq-tailored**: [Explore](https://akashagl92.github.io/Portfolio/torq/)\n- **Viant-tailored**: [Explore](https://akashagl92.github.io/Portfolio/viant/)\n\n---\n\n## Key Themes & Differentiators\n\n### 1. Research-Backed Product Development\nThe hallmark of this portfolio is the integration of **scientific rigor** into product ideation and validation. Each project demonstrates data-driven hypothesis testing before and during development.\n\n### 2. Agentic IDE Efficiency\nA core insight from this portfolio: **agentic IDEs dramatically accelerate MVP velocity while reducing costs**. This is exemplified across all projects where AI-assisted development has scaled capabilities beyond traditional manual limits.\n\n### 3. Marketing Technology Integration\nEach project embeds measurement and analytics capabilities from day one, treating instrumentation as a first-class feature.\n\n---\n\n## Project Deep-Dives\n\n### Portfolio (`Portfolio`)\n**HTML** | [Repo](https://github.com/akashagl92/Portfolio)\n\nThis production-grade platform leverages agentic AI to dynamically generate and scalably deliver over 20 highly-tailored, research-grade portfolio versions with unique analytics and content. It integrates sophisticated data orchestration, custom static site generation, and robust CI/CD pipelines, demonstrating advanced automation and AI-assisted content creation capabilities across diverse industries.\n\n_Tags: Agentic AI, Static Site Generation, CI/CD Automation, Data Orchestration_\n\n---\n\n### 🔮 Planetary & Astrological Intelligence Platform (`erux.ai`)\n**Python** | [Repo](https://github.com/akashagl92/erux.ai)\n\nThis advanced platform delivers personalized, certified astrological insights across Western, Vedic, and Neo-Vedic systems. It leverages precise SwissEphemeris calculations and a sophisticated, agent-driven AI architecture, integrating multiple models with a robust 6-tier failover chain. The system employs polyglot persistence and an AI-driven development workflow, ensuring high-quality, reliable interpretations.\n\n_Tags: AI Agents, Astrological Computing, LLM Orchestration, Polyglot Persistence_\n\n---\n\n### 🤖 Moltbot: Persistent Memory Agent (`moltbot`)\n**TypeScript** | [Repo](https://github.com/akashagl92/moltbot)\n\nThis research-grade personal AI agent platform overcomes LLM attention saturation using Recursive Gated Consolidation (RGC) and Structured State Convergence (SSC). It enables persistent agentic memory, maintaining 100% discovery fidelity across millions of turns where standard architectures fail. The platform integrates diverse web search APIs and external tools, offering a highly extensible and interactive AI agent experience, supported by robust containerization and polyglot development practices.\n\n_Tags: LLM Agents, Persistent Memory, Container Orchestration, Polyglot Development_\n\n---\n\n### 🧠 Infinite Memory: AI Agent Scaling (`agentic-memory-scaling`)\n**Python** | [Repo](https://github.com/akashagl92/agentic-memory-scaling)\n\nIntroduces a novel Recursive Gated Consolidation (RGC) architecture, overcoming the \"Discovery Cliff\" to achieve 100% signal recall for LLM agents over 10 million turns. It eradicates temporal decay, a critical scaling limit, and demonstrates an \"Inverted Latency Law\" through extensive Monte Carlo simulations on advanced hardware like TPUs and OCS. This innovation significantly advances LLM agent memory scaling.\n\n_Tags: Agentic AI, LLM Memory Architectures, Scalability, Hardware Optimization_\n\n---\n\n### 🏛️ Family Heritage Vault (`family-heritage-vault`)\n**TypeScript** | [Live Demo](https://family-heritage-vault.vercel.app)\n\nA secure, interactive heritage vault built with Next.js and TypeScript, dynamically visualizes complex family lineage and kinship pairings. It features a robust media pipeline for a cinematic experience, intelligent routing, and hardened middleware security. The platform integrates AI agents, likely Anthropic Claude, for advanced capabilities such as content generation, intelligent search, and agent orchestration, providing a sophisticated system for exploring and preserving family history.\n\n_Tags: Next.js, TypeScript, AI Integration, Data Visualization_\n\n\n---\n\n## Technical Philosophy\n\n### CI/CD with Security-First Mindset\n- **Unit testing** throughout the codebase\n- **Walk-forward validation** for financial models\n- **LangSmith observability** for agentic systems\n\n### Cost Efficiency Through Agentic Development\n1. **Research acceleration**: Scaling calculations and dataDS tasks via AI agents.\n2. **Rapid prototyping**: Production-ready MVPs with comprehensive documentation.\n\n---\n\n## Summary Statistics\n\n| Metric | Current Value |\n|--------|------------|\n| Total Commits | 930 |\n| Unique Repositories | 14 |\n| Primary Language | Python |\n| Top Languages | N/A |\n| Last Synced | 12/22/2026 |\n\n---\n\n## 🛠 Tech Stack\n\n- Vanilla JavaScript & TypeScript\n- Python (FastAPI, SciPy, LangChain)\n- Neo4j Knowledge Graphs\n- GitHub Actions for automated daily data updates\n\n## 📁 Structure\n\n```\n├── index.html          → General portfolio\n├── alivo/              → Alivo-tailored (Product Enthusiast)\n├── consensys/          → Consensys-tailored (Market Research)\n├── airbnb/             → Airbnb-tailored (Research & Discovery)\n├── data.json           → GitHub activity data (Synced DAILY)\n└── scripts/            → Automation & Dynamic generation\n```\n\n## 🏗 Architecture & Data Flow\n\n```mermaid\ngraph TD\n    A[GitHub Repos] -->|fetch/fetch_contributions.py| B[data.json]\n    A -->|scripts/fetch-project-details.js| C[project-details.json]\n    C -.->|scripts/agentic_chronicler.py| D[project-details-ai.json]\n    B -->|scripts/update-readme.js| E[README.md]\n    D -->|scripts/update-readme.js| E\n    F[README.template.md] -->|scripts/update-readme.js| E\n```\n\n## 🚀 Development\n\n```bash\n# Update GitHub stats & README (requires GITHUB_TOKEN)\npython fetch/fetch_contributions.py\nnode scripts/update-readme.js\n```\n\n\n## 📝 License\n\nMIT\n",
     "files": [
+      {
+        "name": ".agent",
+        "type": "dir",
+        "path": ".agent"
+      },
+      {
+        "name": ".env.example",
+        "type": "file",
+        "path": ".env.example"
+      },
       {
         "name": ".github",
         "type": "dir",
@@ -29,9 +46,39 @@
         "path": ".gitignore"
       },
       {
-        "name": "LICENSE",
+        "name": ".nojekyll",
         "type": "file",
-        "path": "LICENSE"
+        "path": ".nojekyll"
+      },
+      {
+        "name": ".pai",
+        "type": "dir",
+        "path": ".pai"
+      },
+      {
+        "name": "Agrawal_Akash - Resume - Product Leader.docx",
+        "type": "file",
+        "path": "Agrawal_Akash - Resume - Product Leader.docx"
+      },
+      {
+        "name": "Agrawal_Akash - Resume.docx",
+        "type": "file",
+        "path": "Agrawal_Akash - Resume.docx"
+      },
+      {
+        "name": "CODEOWNERS",
+        "type": "file",
+        "path": "CODEOWNERS"
+      },
+      {
+        "name": "CONTRIBUTING.md",
+        "type": "file",
+        "path": "CONTRIBUTING.md"
+      },
+      {
+        "name": "PAI",
+        "type": "dir",
+        "path": "PAI"
       },
       {
         "name": "README.md",
@@ -39,14 +86,79 @@
         "path": "README.md"
       },
       {
-        "name": "assets",
-        "type": "dir",
-        "path": "assets"
+        "name": "README.template.md",
+        "type": "file",
+        "path": "README.template.md"
       },
       {
-        "name": "data",
+        "name": "SECURITY.md",
+        "type": "file",
+        "path": "SECURITY.md"
+      },
+      {
+        "name": "abnormal",
         "type": "dir",
-        "path": "data"
+        "path": "abnormal"
+      },
+      {
+        "name": "aifoundry",
+        "type": "dir",
+        "path": "aifoundry"
+      },
+      {
+        "name": "airbnb",
+        "type": "dir",
+        "path": "airbnb"
+      },
+      {
+        "name": "alivo",
+        "type": "dir",
+        "path": "alivo"
+      },
+      {
+        "name": "ambience",
+        "type": "dir",
+        "path": "ambience"
+      },
+      {
+        "name": "app.js",
+        "type": "file",
+        "path": "app.js"
+      },
+      {
+        "name": "archive",
+        "type": "dir",
+        "path": "archive"
+      },
+      {
+        "name": "ci.yml",
+        "type": "file",
+        "path": "ci.yml"
+      },
+      {
+        "name": "circle",
+        "type": "dir",
+        "path": "circle"
+      },
+      {
+        "name": "consensys",
+        "type": "dir",
+        "path": "consensys"
+      },
+      {
+        "name": "cresta",
+        "type": "dir",
+        "path": "cresta"
+      },
+      {
+        "name": "crunchyroll",
+        "type": "dir",
+        "path": "crunchyroll"
+      },
+      {
+        "name": "data.json",
+        "type": "file",
+        "path": "data.json"
       },
       {
         "name": "docs",
@@ -54,9 +166,54 @@
         "path": "docs"
       },
       {
-        "name": "node_modules",
-        "type": "symlink",
-        "path": "node_modules"
+        "name": "ey",
+        "type": "dir",
+        "path": "ey"
+      },
+      {
+        "name": "fedex",
+        "type": "dir",
+        "path": "fedex"
+      },
+      {
+        "name": "fetch",
+        "type": "dir",
+        "path": "fetch"
+      },
+      {
+        "name": "growth",
+        "type": "dir",
+        "path": "growth"
+      },
+      {
+        "name": "happymoney",
+        "type": "dir",
+        "path": "happymoney"
+      },
+      {
+        "name": "hershey",
+        "type": "dir",
+        "path": "hershey"
+      },
+      {
+        "name": "index.html",
+        "type": "file",
+        "path": "index.html"
+      },
+      {
+        "name": "kraken",
+        "type": "dir",
+        "path": "kraken"
+      },
+      {
+        "name": "motive",
+        "type": "dir",
+        "path": "motive"
+      },
+      {
+        "name": "og-image.png",
+        "type": "file",
+        "path": "og-image.png"
       },
       {
         "name": "package-lock.json",
@@ -69,106 +226,166 @@
         "path": "package.json"
       },
       {
-        "name": "packages",
+        "name": "portable-pai-core",
         "type": "dir",
-        "path": "packages"
+        "path": "portable-pai-core"
       },
       {
-        "name": "railway.json",
+        "name": "project-details-ai.json",
         "type": "file",
-        "path": "railway.json"
+        "path": "project-details-ai.json"
       },
       {
-        "name": "schemas",
+        "name": "project-details.json",
+        "type": "file",
+        "path": "project-details.json"
+      },
+      {
+        "name": "quince",
         "type": "dir",
-        "path": "schemas"
+        "path": "quince"
       },
       {
-        "name": "tsconfig.base.json",
-        "type": "file",
-        "path": "tsconfig.base.json"
+        "name": "reku",
+        "type": "dir",
+        "path": "reku"
       },
       {
-        "name": "vitest.config.ts",
+        "name": "root",
+        "type": "dir",
+        "path": "root"
+      },
+      {
+        "name": "scopely",
+        "type": "dir",
+        "path": "scopely"
+      },
+      {
+        "name": "scripts",
+        "type": "dir",
+        "path": "scripts"
+      },
+      {
+        "name": "showcase",
+        "type": "dir",
+        "path": "showcase"
+      },
+      {
+        "name": "sprinklr",
+        "type": "dir",
+        "path": "sprinklr"
+      },
+      {
+        "name": "stellantis",
+        "type": "dir",
+        "path": "stellantis"
+      },
+      {
+        "name": "style.css",
         "type": "file",
-        "path": "vitest.config.ts"
+        "path": "style.css"
+      },
+      {
+        "name": "test_access.txt",
+        "type": "file",
+        "path": "test_access.txt"
+      },
+      {
+        "name": "tests",
+        "type": "dir",
+        "path": "tests"
+      },
+      {
+        "name": "texasinstruments",
+        "type": "dir",
+        "path": "texasinstruments"
+      },
+      {
+        "name": "torq",
+        "type": "dir",
+        "path": "torq"
+      },
+      {
+        "name": "viant",
+        "type": "dir",
+        "path": "viant"
       }
     ],
     "recentCommits": [
       {
-        "date": "2026-12-21T10:28:40Z",
-        "message": "Document public search and optional authentication for Maestro Ad Library (#11421)",
-        "author": "Wilson C"
+        "date": "2026-12-22T14:27:23Z",
+        "message": "Update portfolio stats & README [skip ci]",
+        "author": "GitHub Actions"
       },
       {
-        "date": "2026-12-21T10:26:41Z",
-        "message": "Add cookiesforai/mcp MCP server (#11420)",
-        "author": "Wilson C"
+        "date": "2026-12-21T15:54:49Z",
+        "message": "Update portfolio stats & README [skip ci]",
+        "author": "GitHub Actions"
       },
       {
-        "date": "2026-12-21T10:26:39Z",
-        "message": "Document public search and optional authentication for Maestro Ad Library",
-        "author": "Tim Keen"
+        "date": "2026-12-20T12:43:36Z",
+        "message": "Update portfolio stats & README [skip ci]",
+        "author": "GitHub Actions"
       },
       {
-        "date": "2026-12-21T10:26:23Z",
-        "message": "Add Competitor Price Stock Changelog Monitor MCP (mambalabsdev/mcp-competitor-price-stock-changelog-monitor) MCP server (#11417)",
-        "author": "Wilson C"
+        "date": "2026-12-19T12:37:22Z",
+        "message": "Update portfolio stats & README [skip ci]",
+        "author": "GitHub Actions"
       },
       {
-        "date": "2026-12-21T10:26:19Z",
-        "message": "Resolve catalog contribution against current main (#11417)",
-        "author": "Wilson C"
+        "date": "2026-12-18T13:08:37Z",
+        "message": "Update portfolio stats & README [skip ci]",
+        "author": "GitHub Actions"
       },
       {
-        "date": "2026-12-21T10:26:01Z",
-        "message": "Add RefinKit (io.github.wangrozen/refinkit) MCP server (#11415)",
-        "author": "Wilson C"
+        "date": "2026-12-17T13:35:49Z",
+        "message": "Update portfolio stats & README [skip ci]",
+        "author": "GitHub Actions"
       },
       {
-        "date": "2026-12-21T10:25:51Z",
-        "message": "Add NetAPI to Security (#11413)",
-        "author": "Wilson C"
+        "date": "2026-12-16T17:27:36Z",
+        "message": "Update portfolio stats & README [skip ci]",
+        "author": "GitHub Actions"
       },
       {
-        "date": "2026-12-21T10:25:43Z",
-        "message": "Resolve catalog contribution against current main (#11413)",
-        "author": "Wilson C"
+        "date": "2026-12-16T02:30:54Z",
+        "message": "Update portfolio stats & README [skip ci]",
+        "author": "GitHub Actions"
       },
       {
-        "date": "2026-12-21T10:25:38Z",
-        "message": "Add FishMCP to Multimedia Processing (#11411)",
-        "author": "Wilson C"
+        "date": "2026-12-15T02:22:06Z",
+        "message": "Update portfolio stats & README [skip ci]",
+        "author": "GitHub Actions"
       },
       {
-        "date": "2026-12-21T10:25:23Z",
-        "message": "Add Shopify App-Gap & Revenue-Leak Lead Qualifier MCP server to marketing-sales--crm (#11410)",
-        "author": "Wilson C"
+        "date": "2026-12-13T22:01:24Z",
+        "message": "Update portfolio stats & README [skip ci]",
+        "author": "GitHub Actions"
       },
       {
-        "date": "2026-12-21T10:25:18Z",
-        "message": "Resolve catalog contribution against current main (#11410)",
-        "author": "Wilson C"
+        "date": "2026-12-12T22:33:02Z",
+        "message": "Update portfolio stats & README [skip ci]",
+        "author": "GitHub Actions"
       },
       {
-        "date": "2026-12-21T10:25:10Z",
-        "message": "Add SparkPict remote MCP server (#11409)",
-        "author": "Wilson C"
+        "date": "2026-12-11T23:48:08Z",
+        "message": "Update portfolio stats & README [skip ci]",
+        "author": "GitHub Actions"
       },
       {
-        "date": "2026-12-21T10:24:50Z",
-        "message": "Add New Company Registrations Feed MCP (mambalabsdev/mcp-new-company-registrations-feed) MCP server (#11407)",
-        "author": "Wilson C"
+        "date": "2026-12-10T23:15:39Z",
+        "message": "Update portfolio stats & README [skip ci]",
+        "author": "GitHub Actions"
       },
       {
-        "date": "2026-12-21T10:24:44Z",
-        "message": "Resolve catalog contribution against current main (#11407)",
-        "author": "Wilson C"
+        "date": "2026-12-09T21:28:08Z",
+        "message": "Update portfolio stats & README [skip ci]",
+        "author": "GitHub Actions"
       },
       {
-        "date": "2026-12-21T10:24:36Z",
-        "message": "Add SealQR MCP server (#11404)",
-        "author": "Wilson C"
+        "date": "2026-12-08T18:54:09Z",
+        "message": "Update portfolio stats & README [skip ci]",
+        "author": "GitHub Actions"
       }
     ]
   },
@@ -1062,396 +1279,6 @@
     ]
   },
   {
-    "name": "Portfolio",
-    "fullName": "akashagl92/Portfolio",
-    "description": "Build a portfolio using my github repo",
-    "url": "https://github.com/akashagl92/Portfolio",
-    "homepage": null,
-    "isPrivate": false,
-    "language": "HTML",
-    "languages": {
-      "HTML": 1021690,
-      "TypeScript": 393032,
-      "CSS": 287517,
-      "Shell": 120954,
-      "JavaScript": 94618,
-      "Python": 80321,
-      "Handlebars": 5679,
-      "Vue": 3564
-    },
-    "stars": 0,
-    "forks": 0,
-    "createdAt": "2025-12-19T03:23:05Z",
-    "updatedAt": "2026-11-12T16:29:11Z",
-    "pushedAt": "2026-12-21T15:54:50Z",
-    "topics": [],
-    "readme": "# Akash Agrawal - 2026 Engineering Portfolio\n\n## Executive Summary\n\nThis portfolio represents a **Data & AI Product Leader** who combines strategic product thinking with deep technical execution. With **930 commits across 14 repositories** in 2025-2026, the work demonstrates a unique ability to architect and build production-grade systems that bridge **data science research**, **marketing technology**, and **agentic AI**—all while maintaining rigorous engineering practices.\n\n## 🌐 Live Sites\n\n- **General**: [Live Site](https://akashagl92.github.io/Portfolio/)\n- **Abnormal-tailored**: [Explore](https://akashagl92.github.io/Portfolio/abnormal/)\n- **Aifoundry-tailored**: [Explore](https://akashagl92.github.io/Portfolio/aifoundry/)\n- **Airbnb-tailored**: [Explore](https://akashagl92.github.io/Portfolio/airbnb/)\n- **Alivo-tailored**: [Explore](https://akashagl92.github.io/Portfolio/alivo/)\n- **Ambience-tailored**: [Explore](https://akashagl92.github.io/Portfolio/ambience/)\n- **Circle-tailored**: [Explore](https://akashagl92.github.io/Portfolio/circle/)\n- **Consensys-tailored**: [Explore](https://akashagl92.github.io/Portfolio/consensys/)\n- **Cresta-tailored**: [Explore](https://akashagl92.github.io/Portfolio/cresta/)\n- **Crunchyroll-tailored**: [Explore](https://akashagl92.github.io/Portfolio/crunchyroll/)\n- **Ey-tailored**: [Explore](https://akashagl92.github.io/Portfolio/ey/)\n- **Fedex-tailored**: [Explore](https://akashagl92.github.io/Portfolio/fedex/)\n- **Happymoney-tailored**: [Explore](https://akashagl92.github.io/Portfolio/happymoney/)\n- **Hershey-tailored**: [Explore](https://akashagl92.github.io/Portfolio/hershey/)\n- **Kraken-tailored**: [Explore](https://akashagl92.github.io/Portfolio/kraken/)\n- **Motive-tailored**: [Explore](https://akashagl92.github.io/Portfolio/motive/)\n- **Quince-tailored**: [Explore](https://akashagl92.github.io/Portfolio/quince/)\n- **Reku-tailored**: [Explore](https://akashagl92.github.io/Portfolio/reku/)\n- **Root-tailored**: [Explore](https://akashagl92.github.io/Portfolio/root/)\n- **Scopely-tailored**: [Explore](https://akashagl92.github.io/Portfolio/scopely/)\n- **Sprinklr-tailored**: [Explore](https://akashagl92.github.io/Portfolio/sprinklr/)\n- **Stellantis-tailored**: [Explore](https://akashagl92.github.io/Portfolio/stellantis/)\n- **Texasinstruments-tailored**: [Explore](https://akashagl92.github.io/Portfolio/texasinstruments/)\n- **Torq-tailored**: [Explore](https://akashagl92.github.io/Portfolio/torq/)\n- **Viant-tailored**: [Explore](https://akashagl92.github.io/Portfolio/viant/)\n\n---\n\n## Key Themes & Differentiators\n\n### 1. Research-Backed Product Development\nThe hallmark of this portfolio is the integration of **scientific rigor** into product ideation and validation. Each project demonstrates data-driven hypothesis testing before and during development.\n\n### 2. Agentic IDE Efficiency\nA core insight from this portfolio: **agentic IDEs dramatically accelerate MVP velocity while reducing costs**. This is exemplified across all projects where AI-assisted development has scaled capabilities beyond traditional manual limits.\n\n### 3. Marketing Technology Integration\nEach project embeds measurement and analytics capabilities from day one, treating instrumentation as a first-class feature.\n\n---\n\n## Project Deep-Dives\n\n### Portfolio (`Portfolio`)\n**HTML** | [Repo](https://github.com/akashagl92/Portfolio)\n\nThis production-grade platform leverages agentic AI to dynamically generate and scalably deliver over 20 highly-tailored, research-grade portfolio versions with unique analytics and content. It integrates sophisticated data orchestration, custom static site generation, and robust CI/CD pipelines, demonstrating advanced automation and AI-assisted content creation capabilities across diverse industries.\n\n_Tags: Agentic AI, Static Site Generation, CI/CD Automation, Data Orchestration_\n\n---\n\n### 🔮 Planetary & Astrological Intelligence Platform (`erux.ai`)\n**Python** | [Repo](https://github.com/akashagl92/erux.ai)\n\nThis advanced platform delivers personalized, certified astrological insights across Western, Vedic, and Neo-Vedic systems. It leverages precise SwissEphemeris calculations and a sophisticated, agent-driven AI architecture, integrating multiple models with a robust 6-tier failover chain. The system employs polyglot persistence and an AI-driven development workflow, ensuring high-quality, reliable interpretations.\n\n_Tags: AI Agents, Astrological Computing, LLM Orchestration, Polyglot Persistence_\n\n---\n\n### 🤖 Moltbot: Persistent Memory Agent (`moltbot`)\n**TypeScript** | [Repo](https://github.com/akashagl92/moltbot)\n\nThis research-grade personal AI agent platform overcomes LLM attention saturation using Recursive Gated Consolidation (RGC) and Structured State Convergence (SSC). It enables persistent agentic memory, maintaining 100% discovery fidelity across millions of turns where standard architectures fail. The platform integrates diverse web search APIs and external tools, offering a highly extensible and interactive AI agent experience, supported by robust containerization and polyglot development practices.\n\n_Tags: LLM Agents, Persistent Memory, Container Orchestration, Polyglot Development_\n\n---\n\n### 🧠 Infinite Memory: AI Agent Scaling (`agentic-memory-scaling`)\n**Python** | [Repo](https://github.com/akashagl92/agentic-memory-scaling)\n\nIntroduces a novel Recursive Gated Consolidation (RGC) architecture, overcoming the \"Discovery Cliff\" to achieve 100% signal recall for LLM agents over 10 million turns. It eradicates temporal decay, a critical scaling limit, and demonstrates an \"Inverted Latency Law\" through extensive Monte Carlo simulations on advanced hardware like TPUs and OCS. This innovation significantly advances LLM agent memory scaling.\n\n_Tags: Agentic AI, LLM Memory Architectures, Scalability, Hardware Optimization_\n\n---\n\n### 🏛️ Family Heritage Vault (`family-heritage-vault`)\n**TypeScript** | [Live Demo](https://family-heritage-vault.vercel.app)\n\nA secure, interactive heritage vault built with Next.js and TypeScript, dynamically visualizes complex family lineage and kinship pairings. It features a robust media pipeline for a cinematic experience, intelligent routing, and hardened middleware security. The platform integrates AI agents, likely Anthropic Claude, for advanced capabilities such as content generation, intelligent search, and agent orchestration, providing a sophisticated system for exploring and preserving family history.\n\n_Tags: Next.js, TypeScript, AI Integration, Data Visualization_\n\n\n---\n\n## Technical Philosophy\n\n### CI/CD with Security-First Mindset\n- **Unit testing** throughout the codebase\n- **Walk-forward validation** for financial models\n- **LangSmith observability** for agentic systems\n\n### Cost Efficiency Through Agentic Development\n1. **Research acceleration**: Scaling calculations and dataDS tasks via AI agents.\n2. **Rapid prototyping**: Production-ready MVPs with comprehensive documentation.\n\n---\n\n## Summary Statistics\n\n| Metric | Current Value |\n|--------|------------|\n| Total Commits | 930 |\n| Unique Repositories | 14 |\n| Primary Language | Python |\n| Top Languages | N/A |\n| Last Synced | 12/21/2026 |\n\n---\n\n## 🛠 Tech Stack\n\n- Vanilla JavaScript & TypeScript\n- Python (FastAPI, SciPy, LangChain)\n- Neo4j Knowledge Graphs\n- GitHub Actions for automated daily data updates\n\n## 📁 Structure\n\n```\n├── index.html          → General portfolio\n├── alivo/              → Alivo-tailored (Product Enthusiast)\n├── consensys/          → Consensys-tailored (Market Research)\n├── airbnb/             → Airbnb-tailored (Research & Discovery)\n├── data.json           → GitHub activity data (Synced DAILY)\n└── scripts/            → Automation & Dynamic generation\n```\n\n## 🏗 Architecture & Data Flow\n\n```mermaid\ngraph TD\n    A[GitHub Repos] -->|fetch/fetch_contributions.py| B[data.json]\n    A -->|scripts/fetch-project-details.js| C[project-details.json]\n    C -.->|scripts/agentic_chronicler.py| D[project-details-ai.json]\n    B -->|scripts/update-readme.js| E[README.md]\n    D -->|scripts/update-readme.js| E\n    F[README.template.md] -->|scripts/update-readme.js| E\n```\n\n## 🚀 Development\n\n```bash\n# Update GitHub stats & README (requires GITHUB_TOKEN)\npython fetch/fetch_contributions.py\nnode scripts/update-readme.js\n```\n\n\n## 📝 License\n\nMIT\n",
-    "files": [
-      {
-        "name": ".agent",
-        "type": "dir",
-        "path": ".agent"
-      },
-      {
-        "name": ".env.example",
-        "type": "file",
-        "path": ".env.example"
-      },
-      {
-        "name": ".github",
-        "type": "dir",
-        "path": ".github"
-      },
-      {
-        "name": ".gitignore",
-        "type": "file",
-        "path": ".gitignore"
-      },
-      {
-        "name": ".nojekyll",
-        "type": "file",
-        "path": ".nojekyll"
-      },
-      {
-        "name": ".pai",
-        "type": "dir",
-        "path": ".pai"
-      },
-      {
-        "name": "Agrawal_Akash - Resume - Product Leader.docx",
-        "type": "file",
-        "path": "Agrawal_Akash - Resume - Product Leader.docx"
-      },
-      {
-        "name": "Agrawal_Akash - Resume.docx",
-        "type": "file",
-        "path": "Agrawal_Akash - Resume.docx"
-      },
-      {
-        "name": "CODEOWNERS",
-        "type": "file",
-        "path": "CODEOWNERS"
-      },
-      {
-        "name": "CONTRIBUTING.md",
-        "type": "file",
-        "path": "CONTRIBUTING.md"
-      },
-      {
-        "name": "PAI",
-        "type": "dir",
-        "path": "PAI"
-      },
-      {
-        "name": "README.md",
-        "type": "file",
-        "path": "README.md"
-      },
-      {
-        "name": "README.template.md",
-        "type": "file",
-        "path": "README.template.md"
-      },
-      {
-        "name": "SECURITY.md",
-        "type": "file",
-        "path": "SECURITY.md"
-      },
-      {
-        "name": "abnormal",
-        "type": "dir",
-        "path": "abnormal"
-      },
-      {
-        "name": "aifoundry",
-        "type": "dir",
-        "path": "aifoundry"
-      },
-      {
-        "name": "airbnb",
-        "type": "dir",
-        "path": "airbnb"
-      },
-      {
-        "name": "alivo",
-        "type": "dir",
-        "path": "alivo"
-      },
-      {
-        "name": "ambience",
-        "type": "dir",
-        "path": "ambience"
-      },
-      {
-        "name": "app.js",
-        "type": "file",
-        "path": "app.js"
-      },
-      {
-        "name": "archive",
-        "type": "dir",
-        "path": "archive"
-      },
-      {
-        "name": "ci.yml",
-        "type": "file",
-        "path": "ci.yml"
-      },
-      {
-        "name": "circle",
-        "type": "dir",
-        "path": "circle"
-      },
-      {
-        "name": "consensys",
-        "type": "dir",
-        "path": "consensys"
-      },
-      {
-        "name": "cresta",
-        "type": "dir",
-        "path": "cresta"
-      },
-      {
-        "name": "crunchyroll",
-        "type": "dir",
-        "path": "crunchyroll"
-      },
-      {
-        "name": "data.json",
-        "type": "file",
-        "path": "data.json"
-      },
-      {
-        "name": "docs",
-        "type": "dir",
-        "path": "docs"
-      },
-      {
-        "name": "ey",
-        "type": "dir",
-        "path": "ey"
-      },
-      {
-        "name": "fedex",
-        "type": "dir",
-        "path": "fedex"
-      },
-      {
-        "name": "fetch",
-        "type": "dir",
-        "path": "fetch"
-      },
-      {
-        "name": "growth",
-        "type": "dir",
-        "path": "growth"
-      },
-      {
-        "name": "happymoney",
-        "type": "dir",
-        "path": "happymoney"
-      },
-      {
-        "name": "hershey",
-        "type": "dir",
-        "path": "hershey"
-      },
-      {
-        "name": "index.html",
-        "type": "file",
-        "path": "index.html"
-      },
-      {
-        "name": "kraken",
-        "type": "dir",
-        "path": "kraken"
-      },
-      {
-        "name": "motive",
-        "type": "dir",
-        "path": "motive"
-      },
-      {
-        "name": "og-image.png",
-        "type": "file",
-        "path": "og-image.png"
-      },
-      {
-        "name": "package-lock.json",
-        "type": "file",
-        "path": "package-lock.json"
-      },
-      {
-        "name": "package.json",
-        "type": "file",
-        "path": "package.json"
-      },
-      {
-        "name": "portable-pai-core",
-        "type": "dir",
-        "path": "portable-pai-core"
-      },
-      {
-        "name": "project-details-ai.json",
-        "type": "file",
-        "path": "project-details-ai.json"
-      },
-      {
-        "name": "project-details.json",
-        "type": "file",
-        "path": "project-details.json"
-      },
-      {
-        "name": "quince",
-        "type": "dir",
-        "path": "quince"
-      },
-      {
-        "name": "reku",
-        "type": "dir",
-        "path": "reku"
-      },
-      {
-        "name": "root",
-        "type": "dir",
-        "path": "root"
-      },
-      {
-        "name": "scopely",
-        "type": "dir",
-        "path": "scopely"
-      },
-      {
-        "name": "scripts",
-        "type": "dir",
-        "path": "scripts"
-      },
-      {
-        "name": "showcase",
-        "type": "dir",
-        "path": "showcase"
-      },
-      {
-        "name": "sprinklr",
-        "type": "dir",
-        "path": "sprinklr"
-      },
-      {
-        "name": "stellantis",
-        "type": "dir",
-        "path": "stellantis"
-      },
-      {
-        "name": "style.css",
-        "type": "file",
-        "path": "style.css"
-      },
-      {
-        "name": "test_access.txt",
-        "type": "file",
-        "path": "test_access.txt"
-      },
-      {
-        "name": "tests",
-        "type": "dir",
-        "path": "tests"
-      },
-      {
-        "name": "texasinstruments",
-        "type": "dir",
-        "path": "texasinstruments"
-      },
-      {
-        "name": "torq",
-        "type": "dir",
-        "path": "torq"
-      },
-      {
-        "name": "viant",
-        "type": "dir",
-        "path": "viant"
-      }
-    ],
-    "recentCommits": [
-      {
-        "date": "2026-12-21T15:54:49Z",
-        "message": "Update portfolio stats & README [skip ci]",
-        "author": "GitHub Actions"
-      },
-      {
-        "date": "2026-12-20T12:43:36Z",
-        "message": "Update portfolio stats & README [skip ci]",
-        "author": "GitHub Actions"
-      },
-      {
-        "date": "2026-12-19T12:37:22Z",
-        "message": "Update portfolio stats & README [skip ci]",
-        "author": "GitHub Actions"
-      },
-      {
-        "date": "2026-12-18T13:08:37Z",
-        "message": "Update portfolio stats & README [skip ci]",
-        "author": "GitHub Actions"
-      },
-      {
-        "date": "2026-12-17T13:35:49Z",
-        "message": "Update portfolio stats & README [skip ci]",
-        "author": "GitHub Actions"
-      },
-      {
-        "date": "2026-12-16T17:27:36Z",
-        "message": "Update portfolio stats & README [skip ci]",
-        "author": "GitHub Actions"
-      },
-      {
-        "date": "2026-12-16T02:30:54Z",
-        "message": "Update portfolio stats & README [skip ci]",
-        "author": "GitHub Actions"
-      },
-      {
-        "date": "2026-12-15T02:22:06Z",
-        "message": "Update portfolio stats & README [skip ci]",
-        "author": "GitHub Actions"
-      },
-      {
-        "date": "2026-12-13T22:01:24Z",
-        "message": "Update portfolio stats & README [skip ci]",
-        "author": "GitHub Actions"
-      },
-      {
-        "date": "2026-12-12T22:33:02Z",
-        "message": "Update portfolio stats & README [skip ci]",
-        "author": "GitHub Actions"
-      },
-      {
-        "date": "2026-12-11T23:48:08Z",
-        "message": "Update portfolio stats & README [skip ci]",
-        "author": "GitHub Actions"
-      },
-      {
-        "date": "2026-12-10T23:15:39Z",
-        "message": "Update portfolio stats & README [skip ci]",
-        "author": "GitHub Actions"
-      },
-      {
-        "date": "2026-12-09T21:28:08Z",
-        "message": "Update portfolio stats & README [skip ci]",
-        "author": "GitHub Actions"
-      },
-      {
-        "date": "2026-12-08T18:54:09Z",
-        "message": "Update portfolio stats & README [skip ci]",
-        "author": "GitHub Actions"
-      },
-      {
-        "date": "2026-12-07T20:00:12Z",
-        "message": "Update portfolio stats & README [skip ci]",
-        "author": "GitHub Actions"
-      }
-    ]
-  },
-  {
     "name": "erux_mcp",
     "fullName": "akashagl92/erux_mcp",
     "description": "Official Model Context Protocol (MCP) server & AI plugin for ERUX — deterministic astronomical ephemeris, Dual-Zodiac natal & mundane charts, 120-year Vimshottari Dasha timelines, topocentric Horas, and Vedic yogas over Streamable HTTP.",
@@ -1461,7 +1288,7 @@
     "language": null,
     "languages": {},
     "stars": 1,
-    "forks": 0,
+    "forks": 1,
     "createdAt": "2026-10-04T03:35:21Z",
     "updatedAt": "2026-11-23T17:07:46Z",
     "pushedAt": "2026-11-14T05:01:43Z",
