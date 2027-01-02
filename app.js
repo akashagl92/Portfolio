@@ -102,23 +102,25 @@ const GithubService = {
     }
 };
 
-document.addEventListener('DOMContentLoaded', async () => {
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('active'); });
-    }, { threshold: 0.1 });
-    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+if (typeof document !== 'undefined') {
+    document.addEventListener('DOMContentLoaded', async () => {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('active'); });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-    const githubData = await GithubService.fetchAllData();
-    if (githubData) updateCharts(githubData);
+        const githubData = await GithubService.fetchAllData();
+        if (githubData) updateCharts(githubData);
 
-    document.querySelectorAll('.glass-card[data-link]').forEach(card => {
-        card.style.cursor = 'pointer';
-        card.addEventListener('click', () => {
-            const link = card.getAttribute('data-link');
-            if (link) window.open(link, '_blank');
+        document.querySelectorAll('.glass-card[data-link]').forEach(card => {
+            card.style.cursor = 'pointer';
+            card.addEventListener('click', () => {
+                const link = card.getAttribute('data-link');
+                if (link) window.open(link, '_blank');
+            });
         });
     });
-});
+}
 
 function updateCharts(data) {
     try {
@@ -156,6 +158,34 @@ function updateCharts(data) {
     } catch (globalError) {
         console.error('v58 Global Chart Failure:', globalError);
     }
+}
+
+function formatVelocityYearRange(years) {
+    const uniqueYears = [...new Set((years || []).filter(Number.isFinite))].sort((a, b) => a - b);
+    if (uniqueYears.length === 0) return '';
+    if (uniqueYears.length === 1) return String(uniqueYears[0]);
+    return `${uniqueYears[0]}-${uniqueYears[uniqueYears.length - 1]}`;
+}
+
+function computeYearLabelPlacement(weekIndex, totalWeeks, preferredSpan = 4) {
+    const safeTotal = Math.max(1, totalWeeks);
+    const safeSpan = Math.max(1, Math.min(preferredSpan, safeTotal));
+    const overflowsRight = (weekIndex + safeSpan) > safeTotal;
+    const startCol = overflowsRight
+        ? Math.max(1, safeTotal - safeSpan + 1)
+        : (weekIndex + 1);
+    return {
+        gridColumn: `${startCol} / span ${safeSpan}`,
+        textAlign: overflowsRight ? 'right' : 'left'
+    };
+}
+
+function updateVelocityHeaderTitle(yearRangeLabel, root = document) {
+    if (!yearRangeLabel || !root) return;
+    const titleEl = root.querySelector('.tech-velocity .viz-header > span') || root.querySelector('.viz-header > span');
+    if (!titleEl) return;
+    const baseTitle = titleEl.textContent.trim().replace(/^\d{4}(?:-\d{4})*\s+/, '');
+    titleEl.textContent = baseTitle ? `${yearRangeLabel} ${baseTitle}` : yearRangeLabel;
 }
 
 function renderEngineeringVelocityGrid(data, grid, monthsEl, yearsEl, tooltip) {
@@ -309,6 +339,9 @@ function renderEngineeringVelocityGrid(data, grid, monthsEl, yearsEl, tooltip) {
     // v68: Mobile labels restored globally for zero-drift structural integrity
     // Restore temporal context for all viewports
 
+    const yearRangeLabel = formatVelocityYearRange(monthTransitions.map(t => t.year));
+    updateVelocityHeaderTitle(yearRangeLabel);
+
     monthTransitions.forEach(({ weekIndex: wIdx, month, year }, idx) => {
         if (monthsEl) {
             const mSpan = document.createElement('span');
@@ -321,13 +354,15 @@ function renderEngineeringVelocityGrid(data, grid, monthsEl, yearsEl, tooltip) {
             const spanWidth = nextTransition ? (nextTransition.weekIndex - wIdx) : (finalTotalWeeks - wIdx);
             
             // Apply absolute coordinate parity via start/span syntax
-            mSpan.style.gridColumn = `${wIdx + 1} / span ${spanWidth}`;
-            
-            // Centering logic: First month is left-aligned, others are centered over their span
-            if (idx === 0) {
-                mSpan.style.textAlign = 'left';
+            const isTrailingNarrow = idx === monthTransitions.length - 1 && spanWidth < 2;
+            if (isTrailingNarrow) {
+                const clampedSpan = Math.min(2, finalTotalWeeks);
+                const startCol = Math.max(1, finalTotalWeeks - clampedSpan + 1);
+                mSpan.style.gridColumn = `${startCol} / span ${clampedSpan}`;
+                mSpan.style.textAlign = 'right';
             } else {
-                mSpan.style.textAlign = 'center';
+                mSpan.style.gridColumn = `${wIdx + 1} / span ${spanWidth}`;
+                mSpan.style.textAlign = idx === 0 ? 'left' : 'center';
             }
             
             monthsEl.appendChild(mSpan);
@@ -336,7 +371,9 @@ function renderEngineeringVelocityGrid(data, grid, monthsEl, yearsEl, tooltip) {
             const ySpan = document.createElement('span');
             ySpan.textContent = year;
             ySpan.className = 'calendar-label-year';
-            ySpan.style.gridColumn = `${wIdx + 1} / span 4`; 
+            const placement = computeYearLabelPlacement(wIdx, finalTotalWeeks, 4);
+            ySpan.style.gridColumn = placement.gridColumn;
+            ySpan.style.textAlign = placement.textAlign;
             yearsEl.appendChild(ySpan);
             lastTrackedYear = year;
         }
@@ -445,4 +482,12 @@ function renderTechDistribution(data, container) {
         legendContainer.appendChild(item);
     });
     container.appendChild(legendContainer);
+}
+
+if (typeof module !== 'undefined' && module.exports) {
+    module.exports = {
+        formatVelocityYearRange,
+        computeYearLabelPlacement,
+        updateVelocityHeaderTitle
+    };
 }
