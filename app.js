@@ -180,6 +180,17 @@ function computeYearLabelPlacement(weekIndex, totalWeeks, preferredSpan = 4) {
     };
 }
 
+function computeMonthLabelPlacement(index, totalTransitions, weekIndex, spanWidth) {
+    const isEdge = totalTransitions > 1 && (index === 0 || index === totalTransitions - 1);
+    if (isEdge && spanWidth < 3) {
+        return null;
+    }
+    return {
+        gridColumn: `${weekIndex + 1} / span ${spanWidth}`,
+        textAlign: index === 0 ? 'left' : 'center'
+    };
+}
+
 function updateVelocityHeaderTitle(yearRangeLabel, root = document) {
     if (!yearRangeLabel || !root) return;
     const titleEl = root.querySelector('.tech-velocity .viz-header > span') || root.querySelector('.viz-header > span');
@@ -344,28 +355,17 @@ function renderEngineeringVelocityGrid(data, grid, monthsEl, yearsEl, tooltip) {
 
     monthTransitions.forEach(({ weekIndex: wIdx, month, year }, idx) => {
         if (monthsEl) {
-            const mSpan = document.createElement('span');
-            mSpan.textContent = months[month];
-            mSpan.className = 'calendar-label-month';
-            
-            // v69: Dynamic Centric Spanning Logic
-            // Calculate span between this transition and the next, or the end of the grid
             const nextTransition = monthTransitions[idx + 1];
             const spanWidth = nextTransition ? (nextTransition.weekIndex - wIdx) : (finalTotalWeeks - wIdx);
-            
-            // Apply absolute coordinate parity via start/span syntax
-            const isTrailingNarrow = idx === monthTransitions.length - 1 && spanWidth < 2;
-            if (isTrailingNarrow) {
-                const clampedSpan = Math.min(2, finalTotalWeeks);
-                const startCol = Math.max(1, finalTotalWeeks - clampedSpan + 1);
-                mSpan.style.gridColumn = `${startCol} / span ${clampedSpan}`;
-                mSpan.style.textAlign = 'right';
-            } else {
-                mSpan.style.gridColumn = `${wIdx + 1} / span ${spanWidth}`;
-                mSpan.style.textAlign = idx === 0 ? 'left' : 'center';
+            const monthPlacement = computeMonthLabelPlacement(idx, monthTransitions.length, wIdx, spanWidth);
+            if (monthPlacement) {
+                const mSpan = document.createElement('span');
+                mSpan.textContent = months[month];
+                mSpan.className = 'calendar-label-month';
+                mSpan.style.gridColumn = monthPlacement.gridColumn;
+                mSpan.style.textAlign = monthPlacement.textAlign;
+                monthsEl.appendChild(mSpan);
             }
-            
-            monthsEl.appendChild(mSpan);
         }
         if (year !== lastTrackedYear && yearsEl) {
             const ySpan = document.createElement('span');
@@ -488,6 +488,7 @@ if (typeof module !== 'undefined' && module.exports) {
     module.exports = {
         formatVelocityYearRange,
         computeYearLabelPlacement,
+        computeMonthLabelPlacement,
         updateVelocityHeaderTitle
     };
 }

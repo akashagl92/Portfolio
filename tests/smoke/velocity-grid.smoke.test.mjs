@@ -9,6 +9,7 @@ const ROOT = process.cwd();
 const {
   formatVelocityYearRange,
   computeYearLabelPlacement,
+  computeMonthLabelPlacement,
   updateVelocityHeaderTitle,
 } = require(path.join(ROOT, "app.js"));
 
@@ -213,4 +214,28 @@ test("style.css locks calendar grid, months, and years to identical fluid tracks
     css,
     /\.hero-calendar \.calendar-days\s*\{[^}]*grid-template-rows:\s*repeat\(7,\s*minmax\(0,\s*1fr\)\)/
   );
+});
+
+test("computeMonthLabelPlacement omits narrow leading/trailing stub months to prevent overlap", () => {
+  assert.equal(computeMonthLabelPlacement(0, 15, 0, 1), null);
+  assert.equal(computeMonthLabelPlacement(0, 15, 0, 2), null);
+  assert.equal(computeMonthLabelPlacement(14, 15, 57, 1), null);
+  assert.equal(computeMonthLabelPlacement(14, 15, 56, 2), null);
+
+  assert.deepEqual(computeMonthLabelPlacement(0, 15, 0, 3), {
+    gridColumn: "1 / span 3",
+    textAlign: "left",
+  });
+  assert.deepEqual(computeMonthLabelPlacement(14, 15, 55, 3), {
+    gridColumn: "56 / span 3",
+    textAlign: "center",
+  });
+  assert.deepEqual(computeMonthLabelPlacement(1, 15, 1, 4), {
+    gridColumn: "2 / span 4",
+    textAlign: "center",
+  });
+  assert.deepEqual(computeMonthLabelPlacement(0, 1, 0, 1), {
+    gridColumn: "1 / span 1",
+    textAlign: "left",
+  });
 });
